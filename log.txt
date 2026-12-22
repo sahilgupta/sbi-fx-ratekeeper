@@ -14728,3 +14728,4 @@ Traceback (most recent call last):
   File "/home/runner/work/sbi-fx-ratekeeper/sbi-fx-ratekeeper/main.py", line 496, in get_latest_pdf_from_sbi
     raise PdfDownloadError(f"Unable to retrieve a valid PDF after {rounds} rounds")
 PdfDownloadError: Unable to retrieve a valid PDF after 3 rounds
+2026-12-22 17:37:33,182 - __main__ - INFO - Saved rates for 30 currencies, published 2026-12-22 15:54
