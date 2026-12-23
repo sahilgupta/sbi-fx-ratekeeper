@@ -14729,3 +14729,4 @@ Traceback (most recent call last):
     raise PdfDownloadError(f"Unable to retrieve a valid PDF after {rounds} rounds")
 PdfDownloadError: Unable to retrieve a valid PDF after 3 rounds
 2026-12-22 17:37:33,182 - __main__ - INFO - Saved rates for 30 currencies, published 2026-12-22 15:54
+2026-12-23 17:28:01,462 - __main__ - INFO - Saved rates for 30 currencies, published 2026-12-23 09:13
